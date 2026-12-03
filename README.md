@@ -9,15 +9,15 @@ A meadow, a barrow cut into the hillside, and the dark under it.
 Native Windows and Linux builds. Original work, not affiliated with Nintendo and
 containing no Nintendo assets.
 
-**The builds are released as [v1.0.0](https://github.com/shelbycountyfc-rgb/barrowfield/releases/tag/v1.0.0).**
+**The builds are released as [v1.0.1](https://github.com/shelbycountyfc-rgb/barrowfield/releases/tag/v1.0.1).**
 This repository holds this page and the checksums; the source code is private.
 
 ## Download
 
 | System | Build |
 | --- | --- |
-| Windows 10/11 (x64) | [`Barrowfield-1.0.0-Windows-x64.zip`](https://github.com/shelbycountyfc-rgb/barrowfield/releases/download/v1.0.0/Barrowfield-1.0.0-Windows-x64.zip) |
-| Linux (x64) | [`Barrowfield-1.0.0-Linux-x64.zip`](https://github.com/shelbycountyfc-rgb/barrowfield/releases/download/v1.0.0/Barrowfield-1.0.0-Linux-x64.zip) |
+| Windows 10/11 (x64) | [`Barrowfield-1.0.1-Windows-x64.zip`](https://github.com/shelbycountyfc-rgb/barrowfield/releases/download/v1.0.1/Barrowfield-1.0.1-Windows-x64.zip) |
+| Linux (x64) | [`Barrowfield-1.0.1-Linux-x64.zip`](https://github.com/shelbycountyfc-rgb/barrowfield/releases/download/v1.0.1/Barrowfield-1.0.1-Linux-x64.zip) |
 | Checksums (SHA-256) | [`SHA256SUMS.txt`](https://github.com/shelbycountyfc-rgb/barrowfield/raw/main/SHA256SUMS.txt) |
 
 Each zip holds one self-contained program and a short `README.txt`, so there is
@@ -38,7 +38,7 @@ sha256sum -c SHA256SUMS.txt      # macOS: shasum -a 256 -c SHA256SUMS.txt
 **Windows (PowerShell)**, in the folder with the zips:
 
 ```powershell
-Get-FileHash .\Barrowfield-1.0.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Barrowfield-1.0.1-Windows-x64.zip -Algorithm SHA256
 ```
 
 Compare the printed hash with the matching line in `SHA256SUMS.txt`; both lines

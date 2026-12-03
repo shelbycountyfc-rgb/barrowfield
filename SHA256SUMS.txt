@@ -1,2 +1,2 @@
-db8dd4b261a1d20d4b4cf22720a23a0a8230e4d6414c4a3d360a725fed04b973  Barrowfield-1.0.0-Windows-x64.zip
-e6ce2edcfe7ac813fe225fb0f398e2de0daed2d2a34e0a345c1763280c33da47  Barrowfield-1.0.0-Linux-x64.zip
+80790abb018388574414ac175190f0c6f38f4ecd8da6109bfdbcf32fbf4f8a27  Barrowfield-1.0.1-Windows-x64.zip
+861b7a9a731f383260e62b249556c4f2e5751b9759af5c544fab33c17f7231a0  Barrowfield-1.0.1-Linux-x64.zip
