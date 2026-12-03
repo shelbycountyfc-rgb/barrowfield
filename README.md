@@ -53,10 +53,11 @@ to return to the field.
 - Windows SmartScreen warns on first launch because the build is not code
   signed. Choose **More info → Run anyway**.
 - Vulkan is the default renderer and gives the intended look. On a machine with
-  no working Vulkan driver the game falls back to OpenGL, where the glow is
-  approximated and 2D MSAA is unavailable, so it looks flatter; the game says so
-  in the corner. Force that path with `--rendering-driver opengl3` if Vulkan
-  misbehaves.
+  no working Vulkan driver the game falls back to OpenGL: the fallback has its
+  own linear-light grade, so brightness, contrast and colour are graded to match
+  the Vulkan build, but the glow is approximated with a shader bloom and 2D MSAA
+  is unavailable, so edges are a little harder. The game says so in the corner.
+  Force that path with `--rendering-driver opengl3` if Vulkan misbehaves.
 - The Linux zip keeps the executable bit. If your extractor drops it:
   `chmod +x Barrowfield.x86_64`.
 - Save data and screenshots go to the Godot user data folder
