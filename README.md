@@ -4,7 +4,7 @@ A top-down action-adventure prototype: one screen per room, real-time 2D
 lighting, and painted art cut from photographs by the project's own tools.
 A meadow, a barrow cut into the hillside, and the dark under it.
 
-![The field: a stone-kerbed path running up to the barrow's dark doorway, a pond on the left, the player at the foot of the path](screenshot-field.png)
+![The field: a stone-kerbed path running up to the barrow's dark doorway, a pond on the left, the player at the foot of the path](screenshot-field.jpg)
 
 Native Windows and Linux builds. Original work, not affiliated with Nintendo and
 containing no Nintendo assets.
